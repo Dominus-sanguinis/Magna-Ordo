@@ -7,11 +7,11 @@
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Crect width='100' height='100' rx='18' fill='%23050505'/%3E%3Ccircle cx='50' cy='50' r='40' fill='none' stroke='%23f2f2f2' stroke-width='4'/%3E%3Cpolygon points='50,10 73.5,82.4 12,37.6 88,37.6 26.5,82.4' fill='none' stroke='%23f2f2f2' stroke-width='4' stroke-linejoin='round'/%3E%3C/svg%3E">
 <link href="https://fonts.googleapis.com/css2?family=Cinzel+Decorative:wght@700;900&family=Cinzel:wght@400;600&family=Cormorant+Garamond:ital,wght@0,400;0,600;1,400&display=swap" rel="stylesheet">
 <style>
-:root{color-scheme:dark;--bg:#050505;--bg2:#0e0e0e;--line:#2a2a2a;--mid:#6b6b6b;--soft:#a8a8a8;--fg:#f2f2f2;
-box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
+:root{color-scheme:dark;--bg:#050505;--bg2:#0e0e0e;--line:#2a2a2a;--mid:#6b6b6b;--soft:#a8a8a8;--fg:#f2f2f2}
 *{box-sizing:border-box}
 html{scroll-behavior:smooth;scroll-padding-top:env(safe-area-inset-top,0px)}
 body{margin:0;background:var(--bg);color:var(--fg);font-family:'Cormorant Garamond',Georgia,serif;font-size:19px;line-height:1.6;
+padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px);
 background-image:radial-gradient(ellipse at 50% 0,#1c1c1c 0,transparent 60%),radial-gradient(ellipse at 50% 100%,#161616 0,transparent 55%);background-attachment:fixed}
 h1,h2,h3,.cz{font-family:'Cinzel',Georgia,serif;font-weight:600;letter-spacing:.18em;text-transform:uppercase}
 .wrap{max-width:980px;margin:0 auto;padding:0 22px}
@@ -22,7 +22,7 @@ nav a:hover{color:var(--fg)}
 .hero{text-align:center;padding:90px 0 70px;position:relative}
 .hero>*{position:relative;z-index:1}
 @keyframes spin2{to{transform:translate(-50%,-50%) rotate(360deg)}}
-body::before{content:"";position:fixed;left:50%;top:50%;width:max(900px,125vmin);aspect-ratio:1;z-index:-1;pointer-events:none;opacity:.2;transform:translate(-50%,-50%);animation:spin2 180s linear infinite;background:url("pentagrama.png") center/100% no-repeat}
+body::before{content:"";position:fixed;left:50%;top:50%;width:max(900px,125vmin);aspect-ratio:1;z-index:-1;pointer-events:none;opacity:.2;transform:translate(-50%,-50%);animation:spin2 180s linear infinite;background:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Ccircle cx='50' cy='50' r='46' fill='none' stroke='%23fff' stroke-width='1.1'/%3E%3Cpolygon points='50,3 77.6,88 5.3,35.5 94.7,35.5 22.4,88' fill='none' stroke='%23fff' stroke-width='1.1' stroke-linejoin='round'/%3E%3C/svg%3E") center/100% no-repeat}
 .hero h1{font-family:'Cinzel Decorative',Georgia,serif;font-weight:900;font-size:clamp(42px,10vw,92px);margin:0;letter-spacing:.14em;
 background:linear-gradient(180deg,#fff,#7a7a7a);-webkit-background-clip:text;background-clip:text;color:transparent;text-shadow:0 0 40px #fff2}
 .hero p{max-width:560px;margin:18px auto 0;color:var(--soft);font-style:italic;font-size:22px}
@@ -36,7 +36,7 @@ h2{text-align:center;font-size:26px;margin:0 0 8px}
 .card .lat{font-style:italic;color:var(--mid);font-size:17px;margin:0 0 2px}
 .card .tr{text-align:center;color:var(--soft);font-size:16px;margin:0 0 14px}
 .card .p{font-size:20px;margin:6px 0 12px;padding:10px 0;border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
-.card ul{margin:10px 0 0;padding:0;list-style:none;font-size:16px;color:var(--soft)}
+.card ul{margin:10px 0 0;padding:0;list-style:none;font-size:16px;color:var(--soft);text-align:left}
 .card li{padding:5px 0 5px 20px;position:relative}
 .card li:before{content:"✠";position:absolute;left:0;color:var(--mid);font-size:12px;top:9px}
 .card li b{color:var(--fg);font-weight:600}
@@ -98,7 +98,7 @@ footer{text-align:center;color:var(--mid);padding:60px 0 40px;font-size:15px;let
 <label for="nome">Nome</label><input id="nome" name="Nome" required maxlength="120" placeholder="Seu nome completo">
 <label for="nasc">Data de nascimento</label><input id="nasc" name="Nascimento" type="date" required>
 <label for="tel">Telefone</label><input id="tel" name="Telefone" type="tel" required maxlength="30" placeholder="(00) 00000-0000">
-<label for="mail">Gmail</label><input id="mail" name="Gmail" type="email" required maxlength="120" placeholder="voce@gmail.com" pattern="[^@\s]+@gmail\.com">
+<label for="mail">Gmail</label><input id="mail" name="Gmail" type="email" required maxlength="120" placeholder="voce@gmail.com" pattern="[^@\s]+@gmail\.com" title="Informe um e-mail @gmail.com">
 <label>Local de moradia</label>
 <div class="row"><input id="pais" name="Pais" required maxlength="60" placeholder="País"><input id="uf" name="Estado" required maxlength="60" placeholder="Estado"><input id="cid" name="Cidade" required maxlength="80" placeholder="Cidade"></div>
 <label for="pacto">Pacto desejado</label>
