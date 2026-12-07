@@ -1,1 +1,119 @@
-e7f3cc63-1980-4327-a205-6c3676691c87
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Magna Ordo</title>
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Crect width='100' height='100' rx='18' fill='%23050505'/%3E%3Ccircle cx='50' cy='50' r='40' fill='none' stroke='%23f2f2f2' stroke-width='4'/%3E%3Cpolygon points='50,10 73.5,82.4 12,37.6 88,37.6 26.5,82.4' fill='none' stroke='%23f2f2f2' stroke-width='4' stroke-linejoin='round'/%3E%3C/svg%3E">
+<link href="https://fonts.googleapis.com/css2?family=Cinzel+Decorative:wght@700;900&family=Cinzel:wght@400;600&family=Cormorant+Garamond:ital,wght@0,400;0,600;1,400&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:dark;--bg:#050505;--bg2:#0e0e0e;--line:#2a2a2a;--mid:#6b6b6b;--soft:#a8a8a8;--fg:#f2f2f2;
+box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth;scroll-padding-top:env(safe-area-inset-top,0px)}
+body{margin:0;background:var(--bg);color:var(--fg);font-family:'Cormorant Garamond',Georgia,serif;font-size:19px;line-height:1.6;
+background-image:radial-gradient(ellipse at 50% 0,#1c1c1c 0,transparent 60%),radial-gradient(ellipse at 50% 100%,#161616 0,transparent 55%);background-attachment:fixed}
+h1,h2,h3,.cz{font-family:'Cinzel',Georgia,serif;font-weight:600;letter-spacing:.18em;text-transform:uppercase}
+.wrap{max-width:980px;margin:0 auto;padding:0 22px}
+nav{display:flex;justify-content:space-between;align-items:center;padding:22px 0;border-bottom:1px solid var(--line)}
+nav b{font-family:'Cinzel Decorative',Georgia,serif;letter-spacing:.2em;font-size:18px}
+nav a{color:var(--soft);text-decoration:none;font-family:'Cinzel',serif;font-size:13px;letter-spacing:.2em;margin-left:20px}
+nav a:hover{color:var(--fg)}
+.hero{text-align:center;padding:90px 0 70px;position:relative}
+.hero>*{position:relative;z-index:1}
+@keyframes spin2{to{transform:translate(-50%,-50%) rotate(360deg)}}
+body::before{content:"";position:fixed;left:50%;top:50%;width:max(900px,125vmin);aspect-ratio:1;z-index:-1;pointer-events:none;opacity:.2;transform:translate(-50%,-50%);animation:spin2 180s linear infinite;background:url("pentagrama.png") center/100% no-repeat}
+.hero h1{font-family:'Cinzel Decorative',Georgia,serif;font-weight:900;font-size:clamp(42px,10vw,92px);margin:0;letter-spacing:.14em;
+background:linear-gradient(180deg,#fff,#7a7a7a);-webkit-background-clip:text;background-clip:text;color:transparent;text-shadow:0 0 40px #fff2}
+.hero p{max-width:560px;margin:18px auto 0;color:var(--soft);font-style:italic;font-size:22px}
+.btn{display:inline-block;margin-top:34px;padding:14px 38px;border:1px solid var(--fg);background:transparent;color:var(--fg);font-family:'Cinzel',serif;letter-spacing:.25em;font-size:13px;text-transform:uppercase;cursor:pointer;text-decoration:none;transition:.3s}
+.btn:hover{background:var(--fg);color:var(--bg)}
+.divider{text-align:center;color:var(--mid);letter-spacing:.6em;margin:40px 0;font-size:14px}
+h2{text-align:center;font-size:26px;margin:0 0 8px}
+.sub{text-align:center;color:var(--mid);font-style:italic;margin-bottom:34px}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:20px}
+.card{text-align:left;display:flex;flex-direction:column}.card .n,.card h3,.card .lat,.card .p{text-align:center}
+.card .lat{font-style:italic;color:var(--mid);font-size:17px;margin:0 0 2px}
+.card .tr{text-align:center;color:var(--soft);font-size:16px;margin:0 0 14px}
+.card .p{font-size:20px;margin:6px 0 12px;padding:10px 0;border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
+.card ul{margin:10px 0 0;padding:0;list-style:none;font-size:16px;color:var(--soft)}
+.card li{padding:5px 0 5px 20px;position:relative}
+.card li:before{content:"✠";position:absolute;left:0;color:var(--mid);font-size:12px;top:9px}
+.card li b{color:var(--fg);font-weight:600}
+.card .btn{margin-top:auto;align-self:center}
+.card .ul{flex:1}
+.card{border:1px solid var(--line);background:linear-gradient(180deg,var(--bg2),#080808);padding:30px 24px;text-align:center;position:relative;transition:.3s}
+.card:hover{border-color:var(--soft);transform:translateY(-4px)}
+.card:before{content:"";position:absolute;inset:6px;border:1px solid #1b1b1b;pointer-events:none}
+.card .n{font-family:'Cinzel Decorative',serif;font-size:34px;color:var(--mid)}
+.card h3{margin:8px 0 10px;font-size:16px}
+.card p{color:var(--soft);font-size:17px;margin:0 0 14px}
+.card .p{font-family:'Cinzel',serif;letter-spacing:.2em;font-size:13px;color:var(--fg)}
+form{max-width:640px;margin:0 auto;border:1px solid var(--soft);padding:34px 28px;background:#0a0a0a;box-shadow:0 0 60px #ffffff0d}
+label{display:block;font-family:'Cinzel',serif;font-size:12px;letter-spacing:.2em;text-transform:uppercase;color:var(--soft);margin:18px 0 6px}
+input,select{width:100%;background:#000;border:1px solid var(--line);border-bottom:1px solid var(--mid);color:var(--fg);padding:12px 14px;font:inherit;font-size:18px;border-radius:0;outline:0}
+input:focus,select:focus{border-color:var(--fg)}
+input::placeholder{color:#555}
+.row{display:grid;grid-template-columns:1fr 1fr 1fr;gap:12px}
+@media(max-width:620px){.row{grid-template-columns:1fr}nav a{margin-left:12px;font-size:11px}}
+form .btn{width:100%;margin-top:28px}
+footer{text-align:center;color:var(--mid);padding:60px 0 40px;font-size:15px;letter-spacing:.15em;border-top:1px solid var(--line);margin-top:70px}
+</style>
+</head>
+<body>
+<div class="wrap">
+<nav><b>MAGNA ORDO</b><div><a href="#pactos">Pactos</a><a href="#selar">Selar</a></div></nav>
+
+<main id="site">
+<section class="hero">
+
+<h1>Magna Ordo</h1>
+<p>Onde o silêncio tem preço e toda promessa é gravada na sombra.</p>
+<a class="btn" href="#selar">Iniciar o Pacto</a>
+</section>
+
+<div class="divider">✦ ✦ ✦</div>
+
+<section id="pactos">
+<h2>Os Pactos</h2>
+<div class="sub">Quatro caminhos. Nenhum retorno.</div>
+<div class="grid">
+<div class="card"><div class="n">I</div><h3>Pactum Initiationis</h3><p class="lat">Pacto de Iniciação</p><p class="tr">“Omnis potestas ab initio venit.”<br>Todo poder nasce de um princípio.</p><div class="p">R$ 47,00</div><p>Processo de iniciação destinado à apresentação dos princípios, regras e compromissos fundamentais da ordem. Estabelece o primeiro registro do requerente e formaliza sua entrada, apresentando as diretrizes que deverão ser respeitadas durante sua permanência.</p><ul class="ul"><li><b>Selo menor personalizado:</b> identificação do pacto em pergaminho</li><li><b>Registro do requerente:</b> inscrição do nome no documento de iniciação</li><li><b>Código de conduta:</b> apresentação das regras e princípios da ordem</li><li><b>Documento de iniciação:</b> formalização dos termos de entrada</li><li><b>Prazo de resposta:</b> retorno em até 7 noites</li></ul><a class="btn" href="#selar" data-p="Pactum Initiationis">Selar</a></div>
+<div class="card"><div class="n">II</div><h3>Pactum Silentii</h3><p class="lat">“Quod celatur, manet.”</p><p class="tr">O que se mantém em segredo, permanece.</p><div class="p">R$ 97,00</div><p>Serviço de elaboração e formalização de um documento particular de confidencialidade, destinado a registrar o compromisso de sigilo entre as partes envolvidas.</p><ul class="ul"><li>Elaboração de documento de confidencialidade</li><li>Selo personalizado gravado em pergaminho</li><li>Identificação das partes envolvidas</li><li>Definição dos termos e limites do sigilo</li><li>Orientações para assinatura do documento</li><li>Acompanhamento por até 7 noites</li></ul><a class="btn" href="#selar" data-p="Pactum Silentii">Selar</a></div>
+<div class="card"><div class="n">III</div><h3>Pactum Vinculi</h3><p class="lat">Pacto do Vínculo</p><p class="tr">“Ad id quod memoria servandum est.”<br>Para aquilo que deve ser preservado na memória.</p><div class="p">R$ 297,00</div><p>Serviço de elaboração e formalização de um documento de vínculo, destinado a registrar uma intenção, compromisso ou conexão entre as partes envolvidas, com elementos personalizados e acompanhamento individual.</p><ul class="ul"><li><b>Selo médio personalizado:</b> produzido para identificar o pacto</li><li><b>Vela de cera negra:</b> item incluído no conjunto</li><li><b>Inscrição do requerente:</b> inclusão do nome no documento</li><li><b>Prazo de resposta:</b> retorno em até 3 noites</li><li><b>Revisão do pacto:</b> uma revisão dos termos e elementos do documento</li></ul><a class="btn" href="#selar" data-p="Pactum Vinculi">Selar</a></div>
+<div class="card"><div class="n">IV</div><h3>Pactum Hereditatis</h3><p class="lat">Pacto da Herança</p><p class="tr">“Quod per generationes transit.”<br>O que atravessa gerações.</p><div class="p">R$ 597,00</div><p>Serviço de elaboração e formalização de um pacto de herança, destinado a registrar compromissos, declarações e informações que devem permanecer preservados ao longo do tempo, com documentação personalizada e acompanhamento.</p><ul class="ul"><li><b>Selo maior em chapa de chumbo:</b> peça personalizada para identificação do pacto</li><li><b>Rito à meia-noite:</b> cerimônia de formalização realizada no horário estabelecido</li><li><b>Prazo de resposta:</b> retorno em até 1 noite</li><li><b>Guarda do pacto:</b> armazenamento e conservação do documento pelo período de um ano</li></ul><a class="btn" href="#selar" data-p="Pactum Hereditatis">Selar</a></div>
+</div>
+</section>
+
+<div class="divider">✦ ✦ ✦</div>
+
+<section id="selar">
+<h2>Selar o Pacto</h2>
+<div class="sub">Inscreva seu nome no grimório. A Ordem entrará em contato.</div>
+<form id="f" action="https://api.web3forms.com/submit" method="POST" autocomplete="on">
+<input type="hidden" name="access_key" value="e7f3cc63-1980-4327-a205-6c3676691c87">
+<input type="hidden" name="subject" value="Novo pacto · Magna Ordo">
+<input type="hidden" name="from_name" value="Magna Ordo">
+<input type="checkbox" name="botcheck" style="display:none" tabindex="-1" autocomplete="off">
+<label for="nome">Nome</label><input id="nome" name="Nome" required maxlength="120" placeholder="Seu nome completo">
+<label for="nasc">Data de nascimento</label><input id="nasc" name="Nascimento" type="date" required>
+<label for="tel">Telefone</label><input id="tel" name="Telefone" type="tel" required maxlength="30" placeholder="(00) 00000-0000">
+<label for="mail">Gmail</label><input id="mail" name="Gmail" type="email" required maxlength="120" placeholder="voce@gmail.com" pattern="[^@\s]+@gmail\.com">
+<label>Local de moradia</label>
+<div class="row"><input id="pais" name="Pais" required maxlength="60" placeholder="País"><input id="uf" name="Estado" required maxlength="60" placeholder="Estado"><input id="cid" name="Cidade" required maxlength="80" placeholder="Cidade"></div>
+<label for="pacto">Pacto desejado</label>
+<select id="pacto" name="Pacto"><option>Pactum Initiationis — R$ 47,00</option><option>Pactum Silentii — R$ 97,00</option><option>Pactum Vinculi — R$ 297,00</option><option>Pactum Hereditatis — R$ 597,00</option></select>
+<button class="btn" type="submit" id="go">Selar com sangue de tinta</button>
+</form>
+</section>
+</main>
+
+<footer>© MAGNA ORDO · MMXXVI · ✠</footer>
+</div>
+
+<script>
+const $=id=>document.getElementById(id);
+document.querySelectorAll('[data-p]').forEach(a=>a.addEventListener('click',()=>{const s=$('pacto');for(const o of s.options)if(o.text.startsWith(a.dataset.p))s.value=o.value;}));
+</script>
+</body>
+</html>
