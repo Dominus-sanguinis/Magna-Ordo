@@ -114,6 +114,30 @@ footer{text-align:center;color:var(--mid);padding:60px 0 40px;font-size:15px;let
 <script>
 const $=id=>document.getElementById(id);
 document.querySelectorAll('[data-p]').forEach(a=>a.addEventListener('click',()=>{const s=$('pacto');for(const o of s.options)if(o.text.startsWith(a.dataset.p))s.value=o.value;}));
+
+$('f').addEventListener('submit', async e=>{
+  e.preventDefault();
+  const btn=$('go'), txt=btn.textContent;
+  btn.disabled=true; btn.textContent='Selando...';
+  try{
+    const r=await fetch('https://api.web3forms.com/submit',{
+      method:'POST',
+      headers:{'Accept':'application/json'},
+      body:new FormData(e.target)
+    });
+    const j=await r.json();
+    if(j.success){
+      btn.textContent='Pacto selado. A Ordem entrará em contato.';
+      e.target.reset();
+    }else{
+      btn.textContent=txt; btn.disabled=false;
+      alert('Erro: '+(j.message||'tente novamente'));
+    }
+  }catch(err){
+    btn.textContent=txt; btn.disabled=false;
+    alert('Falha de conexão. Tente novamente.');
+  }
+});
 </script>
 </body>
 </html>
